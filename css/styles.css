@@ -272,6 +272,11 @@ p { margin: 0; }
 .p-cat { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .14em; color: var(--naranja); }
 .p-name { font-family: var(--f-display); font-weight: 800; font-stretch: 90%; font-size: 1.12rem; line-height: 1.2; }
 .p-desc { color: var(--ink-2); font-size: .94rem; }
+.p-stock {
+  align-self: flex-start; font-size: .74rem; font-weight: 700; padding: 3px 10px; border-radius: 999px;
+  background: rgba(23,25,27,.06); color: var(--ink-2);
+}
+.p-stock--ok { background: #e3f1e4; color: #23612b; }
 .p-sizes { list-style: none; padding: 0; margin: 2px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .p-sizes li {
   font-size: .78rem; font-weight: 700; padding: 3px 8px; border-radius: 6px;
